@@ -1,0 +1,8 @@
+# For Node modules
+node_modules/
+
+#For environment files
+.env
+
+# Terminal Testing files
+test-gemini.js
